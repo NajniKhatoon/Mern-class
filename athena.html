@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Athena Landing Page</title>
+    <style>
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    body {
+        background-color: #ffffff;
+    }
+
+    .navbar {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 20px 80px;
+    }
+
+    .logo {
+        font-weight: bold;
+        font-size: 24px;
+        color: #E85D22; 
+    }
+
+    nav ul {
+        display: flex;
+        list-style: none;
+        gap: 30px;
+    }
+
+    nav ul li a {
+        text-decoration: none;
+        color: #333;
+        font-size: 14px;
+    }
+
+    .btn-login {
+        background-color: #E85D22;
+        color: white;
+        border: none;
+        padding: 10px 25px;
+        border-radius: 20px;
+        cursor: pointer;
+    }
+
+    .hero-container {
+        padding: 0 80px;
+        margin-top: 20px;
+    }
+
+    .hero-card {
+        position: relative;
+        width: 100%;
+        height: 554px; 
+        border-radius: 20px;
+        background-image: url('./temple2.png'); 
+        background-size: cover;
+        background-position: center;
+        display: flex;
+        align-items: center;
+        padding-left: 60px;
+        color: white;
+        overflow: hidden;
+    }
+
+    .hero-content {
+        max-width: 500px;
+    }
+
+    .hero-content h1 {
+        font-size: 48px;
+        margin-bottom: 10px;
+    }
+
+    .hero-content .subtitle {
+        font-size: 20px;
+        color: #E85D22;
+        font-weight: bold;
+        margin-bottom: 15px;
+    }
+
+    .hero-content .description {
+        font-size: 14px;
+        line-height: 1.6;
+        margin-bottom: 30px;
+        opacity: 0.9;
+    }
+
+    .btn-get-started {
+        background-color: #E85D22;
+        color: white;
+        border: none;
+        padding: 12px 30px;
+        border-radius: 5px;
+        font-weight: bold;
+        cursor: pointer;
+    }
+    </style>
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="logo">Athena</div>
+        <nav>
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#">About</a></li>
+                <li><a href="#">Services</a></li>
+                <li><a href="#">Products</a></li>
+                <li><a href="#">Contact</a></li>
+            </ul>
+        </nav>
+        <button class="btn-login">Login</button>
+    </header>
+
+    <section class="hero-container">
+        <div class="hero-card">
+            <div class="hero-content">
+                <h1>Some Catchy Line</h1>
+                <p class="subtitle">Line to support the catchy line</p>
+                <p class="description">
+                    Id orci malesuada elit urna nibh. At velit suspendisse mi mauris sed nunc. 
+                    In sit mi sit dictumst. Vel sed lectus in egestas platea nibh nibh feugiat. 
+                    Tellus sollicitudin metus nunc sem. Cursus facilisis risus pulvinar velit.
+                </p>
+                <button class="btn-get-started">Get Started</button>
+            </div>
+        </div>
+    </section>
+
+</body>
+</html>
