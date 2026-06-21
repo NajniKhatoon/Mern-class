@@ -1,0 +1,37 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+.container{
+    /* display: flex;
+    justify-content: center;
+    align-items: center; */
+    padding: 2vw 10vw;
+}
+.box{
+    background-position: center;
+    background-size: cover;
+    border: 1px solid white;
+    background-color: rgba(0, 0, 0, 0.1);
+    background-blend-mode: overlay;
+    transition: all 1s ease-in-out;
+    /* height: 100px; */
+}
+.box:hover{
+    background-position: top;
+    background-color: rgba(212, 217, 221, 0.618);
+}
+.boxes{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    /* gap: 24px; */
+    grid-auto-rows: 200px;
+}
+.row-span{
+    grid-row: span 2;
+}
+.col-span{
+    grid-column: span 2;
+}

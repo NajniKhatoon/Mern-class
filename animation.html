@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Animation</title>
+    <style>
+        body{
+            background-color: black;
+        }
+        .container{
+            border: 1px solid white;
+            height: 300px;
+            width: 300px;
+            margin: 80px auto;
+            border-radius: 50%;
+            animation-name: loading;
+            animation-duration: 4s;
+            /* animation-delay: 2s; */
+            animation-iteration-count: infinite;
+            animation-timing-function: linear;
+            animation-direction: normal;
+
+        }
+        .box{
+            background-color: wheat;
+            height: 100px;
+            width: 100px;
+            border-radius: 50%;
+            /* animation-name: mern; */
+            animation-name: loading;
+            animation-duration: 4s;
+            /* animation-delay: 2s; */
+            animation-iteration-count: infinite;
+            animation-timing-function: linear;
+            animation-direction: normal;
+
+            /* animation-timing-function: cubic-bezier(0.075, 0.82, 0.165, 1); */
+            /* transition: all 2s ease-in-out; */
+        }
+        @keyframes loading{
+            from{
+                transform: rotate(0deg);
+            }
+            to{
+                transform: rotate(360deg);
+            }
+        }
+        @keyframes mern{
+            0%, 100%{transform: translate(0,0);}
+            25%{transform: translate(200px,0);
+            background-color: blue;}
+            50%{transform: translate(200px,200px);
+            background-color: red;}
+            75%{transform: translate(0,200px);}
+            /* 0% {background-color: red;}
+            25% {background-color: yellow;}
+            50% {background-color: purple;}
+            100% {background-color: aliceblue;} */
+        }
+        .dots{
+            display: flex;
+            color: wheat;
+            justify-content: center;
+            font-size: 40px;
+            gap: 8px;
+            font-weight: 800;
+            animation: typing 2s linear infinite;
+
+        }
+        .a{
+            animation: a 2s linear infinite;
+            animation-delay: 2s;
+        }
+        @keyframes bounce{
+
+        }
+        @keyframes typing{
+            0%{
+                transform: translate(0,0);
+            }
+            100%{transform: translate(200px,200px);}
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="box"></div>
+        <div class="dots">
+            <span>.</div>
+            <span>.</div>
+            <span>.</div>
+        </div>
+    </div>
+</body>
+</html>

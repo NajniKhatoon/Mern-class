@@ -139,6 +139,13 @@ nav{
     padding: 65px 0;
     max-width: 1440px;
     margin: 0 auto;
+    
+}
+
+.parent{
+    display: flex;
+    justify-content: space-between;
+    padding: 0 80px;
 }
 .Subs-heading h2{
     font-family: 'Playfair Display', serif;
@@ -170,4 +177,8 @@ nav{
     letter-spacing: 0.06rem;
     display: inline;
     margin-bottom: 40px;
+}
+.Subs-heading img{
+    width: 100%;
+    max-height: 100px;
 }

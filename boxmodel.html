@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Box Model</title>
+    <style>
+        *{
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: "Poppins", sans-serif;
+    }
+    .box{
+        border: 1px solid red;
+        padding: 50px 20px;
+        margin: 30px 10px;
+        height: 300px;
+        width: 300px;
+    }
+    .navbar{
+        background-color: coral;
+        height: 60px;
+        padding-left: 60px;
+    }
+    .logo{
+        padding: none;
+        font-size: 32px;
+        font-weight: 700px;
+    }
+    .blog{
+        padding: 10px 60px;
+        text-align: center;
+    }
+    .blog p{
+        font-size: 20px;
+    }
+    .icon{
+        color: red;
+        font-size: 30px;
+    }
+    </style>
+</head>
+<body>
+    <nav class="navbar">
+        <span class="logo">Logo</span>
+        <span class="material-symbols-outined icon">Home</span>
+    </nav>
+    <div class="blog">
+        <h1>Blog</h1>
+        <p>Welcome to our photography, adventure, and travel blog. We’re a married Australian couple that has been travelling the world full-time together since 2008, searching for the planet’s best destinations, cuisine, cultures and experiences. In fact we’re still on the road right now, working as travel journalists and professional content creators.
+            This site has evolved over the years to be one of the biggest and most trusted travel blogs in the world, and our goal is to publish the most epic travel guides, photography tips and in-depth, honest gear reviews on the internet. The NOMADasaurus mission is to inspire and help you plan your next bucket list trip, travel sustainably and turn your life into an adventure.
+            We hope you enjoy the site, and if you’d like to know more check out our story below.</p>
+    </div>
+    <script src="./function.js"></script>
+</body>
+</html>
